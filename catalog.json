@@ -114,6 +114,44 @@
     "ink": "#EFE6D0",
     "accent": "#C9A13B"
    }
+  },
+  {
+    "id": "baskerville",
+    "title": "Il mastino dei Baskerville",
+    "author": "Arthur Conan Doyle",
+    "version": 1,
+    "status": "available",
+    "package": "baskerville.zip",
+    "size": 20481,
+    "voice": {"package": "baskerville_voce.zip", "size": 7492044, "version": 1},
+    "difficulty": "medio",
+    "blurb": "Una leggenda di famiglia, un erede appena arrivato dal Canada, e una brughiera dove di notte corre un cane che nessuno ha mai visto. Holmes resta a Londra: questa volta tocca a te.",
+    "cover": {
+      "bg": "#2A2E2A",
+      "ink": "#EDE6D8",
+      "accent": "#C9A13B",
+      "scene": "brughiera",
+      "motif": "mastino"
+    }
+  },
+  {
+    "id": "faro",
+    "title": "Il faro della Civetta",
+    "author": "Racconto originale",
+    "version": 1,
+    "status": "available",
+    "package": "faro.zip",
+    "size": 19024,
+   "voice": {"package": "faro_voce.zip", "size": 7682259, "version": 1},
+    "difficulty": "difficile",
+    "blurb": "Uno scoglio nel mar Ligure, un faro spento, il guardiano sparito e una tempesta in arrivo. A mezzanotte passa un piroscafo con duecento persone a bordo. Il libro più difficile della biblioteca.",
+    "cover": {
+      "bg": "#1F2A33",
+      "ink": "#EFE6D0",
+      "accent": "#F2C14E",
+      "scene": "lanterna",
+      "motif": "faro"
+    }
   }
  ]
 }
